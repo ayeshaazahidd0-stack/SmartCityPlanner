@@ -1,0 +1,45 @@
+15 25
+Margalla_Hospital H
+F6_Sector N
+F7_Sector N
+F8_Sector N
+G9_Sector N
+Blue_Area N
+Zero_Point N
+I8_Sector N
+Faizabad N
+Saddar_Market N
+Chaklala_Clinic H
+Rawal_Campus N
+E11_Sector N
+Jinnah_Super N
+PIMS_Hospital H
+Margalla_Hospital F6_Sector 1.8
+F6_Sector F7_Sector 1.4
+F7_Sector F8_Sector 1.7
+F8_Sector G9_Sector 2.6
+G9_Sector Zero_Point 2.2
+F6_Sector Blue_Area 1.9
+Blue_Area Zero_Point 2.5
+Zero_Point Faizabad 2.1
+Faizabad I8_Sector 2.4
+Faizabad Saddar_Market 3.8
+Saddar_Market Chaklala_Clinic 2.7
+Saddar_Market Rawal_Campus 3.1
+Chaklala_Clinic Rawal_Campus 2.0
+F7_Sector Jinnah_Super 1.2
+Jinnah_Super E11_Sector 3.4
+E11_Sector F8_Sector 3.9
+G9_Sector I8_Sector 3.2
+I8_Sector PIMS_Hospital 2.3
+PIMS_Hospital G9_Sector 1.6
+PIMS_Hospital Blue_Area 2.4
+Blue_Area Saddar_Market 4.5
+Zero_Point Rawal_Campus 4.2
+Rawal_Campus I8_Sector 3.5
+E11_Sector Margalla_Hospital 4.1
+Jinnah_Super Margalla_Hospital 2.3
+Chaklala_Clinic I8_Sector 4.0
+F8_Sector PIMS_Hospital 2.9
+Blue_Area F7_Sector 1.5
+Faizabad Chaklala_Clinic 3.3
