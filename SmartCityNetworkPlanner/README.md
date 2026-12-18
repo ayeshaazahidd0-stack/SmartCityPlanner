@@ -51,22 +51,28 @@ java -cp bin SmartCityPlannerApp
 ## Module Output Screenshots
 
 ### Module 1: Location Directory (Hashing)
-![Module 1 Output](screenshots/module1.png)
+<img width="689" height="288" alt="image" src="https://github.com/user-attachments/assets/da24574b-eee3-4bae-9875-c80d429879c0" />
+
 
 ### Module 2: City Map (Graph Representation)
-![Module 2 Output](screenshots/module2.png)
+<img width="669" height="486" alt="image" src="https://github.com/user-attachments/assets/706109a9-17fc-4710-a10e-81fcf58261fb" />
+<img width="654" height="467" alt="image" src="https://github.com/user-attachments/assets/f86d7311-ee10-4d95-a4a4-71bfa0975498" />
 
 ### Module 3: Network Check (BFS & DFS)
-![Module 3 Output](screenshots/module3.png)
+<img width="665" height="346" alt="image" src="https://github.com/user-attachments/assets/74c3d16c-3c4c-4500-a9c0-125931518fcb" />
+
 
 ### Module 4: Fibre Network Planner (Kruskal & Prim)
-![Module 4 Output](screenshots/module4.png)
+<img width="505" height="425" alt="image" src="https://github.com/user-attachments/assets/0f018997-d887-475b-899d-4b2c0ffce1f5" />
+
 
 ### Module 5: Emergency Dispatch (Dijkstra)
-![Module 5 Output](screenshots/module5.png)
+<img width="702" height="296" alt="image" src="https://github.com/user-attachments/assets/48b16bbe-b355-4b98-a797-ea8a050d9f74" />
+
 
 ### Module 6: Fire Station Planner (Floyd-Warshall)
-![Module 6 Output](screenshots/module6.png)
+<img width="755" height="429" alt="image" src="https://github.com/user-attachments/assets/107b6c32-63d5-471b-aff0-849dce8e0fe7" />
+
 
 ## Time Complexity of Algorithms
 
